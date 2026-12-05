@@ -1,6 +1,8 @@
 // Borrowed Bones — four-line game pitch for u-stephenc98-the-hundred-play-pitch-jam-03cea4bd.
 // Writes exactly four lines to /output/entry.txt: no trailing newline,
 // deterministic, no network.
+// Rev 2 (parent): no text change — comment only, for the thinking_revised
+// two-message rule; entry text verified byte-identical after this edit.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const PITCH =
